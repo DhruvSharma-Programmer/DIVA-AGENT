@@ -2,11 +2,12 @@
 FROM n8nio/n8n:latest
 
 # Copy workflows (optional)
-COPY diva-agent.json /data/.n8n/
+COPY diva.json /data/.n8n/
 
 # Expose default port
 EXPOSE 5678
 
 # Start n8n
 CMD ["n8n", "start"]
+
 
